@@ -28,7 +28,9 @@ Graphrt runs the AI assistants and automations your business depends on, on your
 | --- | --- |
 | [graphrt](https://github.com/Graphrt/graphrt) | The runtime. One small Rust binary that runs agents as a CLI, an HTTP service, a scale to zero gateway, or inside your app |
 | [graphrt-builder-desktop](https://github.com/Graphrt/graphrt-builder-desktop) | Graphrt Desktop, the no code app for building and testing agents |
-| [graphrt-plugins](https://github.com/Graphrt/graphrt-plugins) | Plugins for WhatsApp, Slack, Google Sheets, Gmail, databases and more |
+| [graphrt-plugins](https://github.com/Graphrt/graphrt-plugins) | Plugins for WhatsApp, Slack, Google Sheets, Gmail, databases, e-signature, accounting and more |
+| [graphrt-marketplace](https://github.com/Graphrt/graphrt-marketplace) | The plugin marketplace service, with signed plugin and skill listings |
+| [graphrt-router](https://github.com/Graphrt/graphrt-router) | Model routing and usage metering across providers |
 | [graphrt-examples](https://github.com/Graphrt/graphrt-examples) | Example agents to copy and adapt |
 | [homebrew-graphrt](https://github.com/Graphrt/homebrew-graphrt) | Homebrew tap |
 
